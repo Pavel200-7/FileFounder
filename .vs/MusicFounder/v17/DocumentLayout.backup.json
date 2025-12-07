@@ -1,0 +1,138 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\pavli\\Desktop\\Music\\vs\\MusicFounder\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{B5FFCA13-EA94-4546-9F67-2E260ED0A9E1}|MusicFounder.csproj|c:\\users\\pavli\\desktop\\music\\vs\\musicfounder\\src\\classes\\filescopyer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B5FFCA13-EA94-4546-9F67-2E260ED0A9E1}|MusicFounder.csproj|solutionrelative:src\\classes\\filescopyer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B5FFCA13-EA94-4546-9F67-2E260ED0A9E1}|MusicFounder.csproj|c:\\users\\pavli\\desktop\\music\\vs\\musicfounder\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B5FFCA13-EA94-4546-9F67-2E260ED0A9E1}|MusicFounder.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B5FFCA13-EA94-4546-9F67-2E260ED0A9E1}|MusicFounder.csproj|c:\\users\\pavli\\desktop\\music\\vs\\musicfounder\\musicfounder.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{B5FFCA13-EA94-4546-9F67-2E260ED0A9E1}|MusicFounder.csproj|solutionrelative:musicfounder.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B5FFCA13-EA94-4546-9F67-2E260ED0A9E1}|MusicFounder.csproj|c:\\users\\pavli\\desktop\\music\\vs\\musicfounder\\src\\classes\\musiccopyservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B5FFCA13-EA94-4546-9F67-2E260ED0A9E1}|MusicFounder.csproj|solutionrelative:src\\classes\\musiccopyservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B5FFCA13-EA94-4546-9F67-2E260ED0A9E1}|MusicFounder.csproj|c:\\users\\pavli\\desktop\\music\\vs\\musicfounder\\src\\classes\\filesfinder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B5FFCA13-EA94-4546-9F67-2E260ED0A9E1}|MusicFounder.csproj|solutionrelative:src\\classes\\filesfinder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B5FFCA13-EA94-4546-9F67-2E260ED0A9E1}|MusicFounder.csproj|c:\\users\\pavli\\desktop\\music\\vs\\musicfounder\\src\\classes\\configuration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B5FFCA13-EA94-4546-9F67-2E260ED0A9E1}|MusicFounder.csproj|solutionrelative:src\\classes\\configuration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d84ee353-0bef-5a41-a649-8f89aca5d84d}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "MusicFounder.csproj",
+              "DocumentMoniker": "C:\\Users\\pavli\\Desktop\\Music\\vs\\MusicFounder\\MusicFounder.csproj",
+              "RelativeDocumentMoniker": "MusicFounder.csproj",
+              "ToolTip": "C:\\Users\\pavli\\Desktop\\Music\\vs\\MusicFounder\\MusicFounder.csproj",
+              "RelativeToolTip": "MusicFounder.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-12-07T16:48:42.718Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "MusicCopyService.cs",
+              "DocumentMoniker": "C:\\Users\\pavli\\Desktop\\Music\\vs\\MusicFounder\\src\\Classes\\MusicCopyService.cs",
+              "RelativeDocumentMoniker": "src\\Classes\\MusicCopyService.cs",
+              "ToolTip": "C:\\Users\\pavli\\Desktop\\Music\\vs\\MusicFounder\\src\\Classes\\MusicCopyService.cs",
+              "RelativeToolTip": "src\\Classes\\MusicCopyService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-07T16:30:21.032Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "FilesCopyer.cs",
+              "DocumentMoniker": "C:\\Users\\pavli\\Desktop\\Music\\vs\\MusicFounder\\src\\Classes\\FilesCopyer.cs",
+              "RelativeDocumentMoniker": "src\\Classes\\FilesCopyer.cs",
+              "ToolTip": "C:\\Users\\pavli\\Desktop\\Music\\vs\\MusicFounder\\src\\Classes\\FilesCopyer.cs",
+              "RelativeToolTip": "src\\Classes\\FilesCopyer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-07T16:11:32.709Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "FilesFinder.cs",
+              "DocumentMoniker": "C:\\Users\\pavli\\Desktop\\Music\\vs\\MusicFounder\\src\\Classes\\FilesFinder.cs",
+              "RelativeDocumentMoniker": "src\\Classes\\FilesFinder.cs",
+              "ToolTip": "C:\\Users\\pavli\\Desktop\\Music\\vs\\MusicFounder\\src\\Classes\\FilesFinder.cs",
+              "RelativeToolTip": "src\\Classes\\FilesFinder.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAgwCoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-07T16:11:02.779Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Configuration.cs",
+              "DocumentMoniker": "C:\\Users\\pavli\\Desktop\\Music\\vs\\MusicFounder\\src\\Classes\\Configuration.cs",
+              "RelativeDocumentMoniker": "src\\Classes\\Configuration.cs",
+              "ToolTip": "C:\\Users\\pavli\\Desktop\\Music\\vs\\MusicFounder\\src\\Classes\\Configuration.cs",
+              "RelativeToolTip": "src\\Classes\\Configuration.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAABTAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-07T16:09:56.355Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\pavli\\Desktop\\Music\\vs\\MusicFounder\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\pavli\\Desktop\\Music\\vs\\MusicFounder\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-07T16:09:18.21Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{56df62a4-05a3-4e5b-aa1a-99371ccfb997}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
